@@ -43,8 +43,6 @@ This scenario simulates a real-world challenge faced by maintenance planners: de
 
     ![Imported destination](imported_destination.png)
 
-    If the service is not available, or you simply want to run your own, you can [install your own service](https://github.tools.sap/csd-cis-brazil/sample-maintenance-srv) and modify the destination accordingly.
-
 ### Create a Private Environment
 
 Joule Studio classic's dedicated private environments provide safe, isolated spaces for experimenting with Joule agents. They allow you to build, test, and refine your agents and skills without affecting any shared or productive environments.
