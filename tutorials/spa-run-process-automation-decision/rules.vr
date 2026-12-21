@@ -1,0 +1,15 @@
+
+[VALIDATE_4]
+###Rule
+multiple-choice
+
+###Question
+Once the process is triggered, what are the options available to you?
+
+###Match
+@stored-in-ims
+[ ] Work on the Tasks
+[ ] Monitor the Process and Automation
+[ ] Execute the Process
+[ ] Gain visibility into the Business Process
+[VALIDATE_4]

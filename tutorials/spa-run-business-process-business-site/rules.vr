@@ -1,0 +1,15 @@
+
+[VALIDATE_5]
+###Rule
+multiple-choice
+
+###Question
+Which items are necessary to configure the Process Trigger :
+
+###Match
+@stored-in-ims
+[ ] Visibility Scenario
+[ ] Role of type Everyone
+[ ] Process Workspace
+[ ] App of type Process Trigger
+[VALIDATE_5]

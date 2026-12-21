@@ -1,0 +1,29 @@
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Is the form link to run the business process generated before deploying the package?
+
+###Match
+@stored-in-ims
+[ ] Yes
+[ ] No
+[VALIDATE_3]
+
+
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+Where can an end user work on the forms?
+
+###Match
+@stored-in-ims
+[ ] Chat Bot
+[ ] Monitor Workflow Application
+[ ] My Inbox
+[ ] Process Workspace
+[VALIDATE_5]

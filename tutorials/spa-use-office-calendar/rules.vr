@@ -1,0 +1,42 @@
+[VALIDATE_7]
+###Rule
+single-choice
+
+###Question
+Which calendar activity lets you know if a user is free for a meeting?
+
+###Match
+@stored-in-ims
+[ ] List Calendar Events
+[ ] Check Users Availability
+[ ] Send Meeting Request
+[ ] Get Meeting Responses
+[VALIDATE_7]
+
+[VALIDATE_9]
+###Rule
+single-choice
+
+###Question
+If you need to make changes to a calendar event created, which activity would you use?
+
+###Match
+@stored-in-ims
+[ ] Send Meeting Request
+[ ] Delete Event
+[ ] Get Meeting Responses
+[ ] Update Event
+[VALIDATE_9]
+
+[VALIDATE_10]
+###Rule
+single-choice
+
+###Question
+If a calendar event gets modified, does the eventId change?
+
+###Match
+@stored-in-ims
+[ ] false
+[ ] true
+[VALIDATE_10]
