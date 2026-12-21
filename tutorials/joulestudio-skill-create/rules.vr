@@ -1,0 +1,12 @@
+[VALIDATE_9]
+###Rule
+single-choice
+
+###Question
+The Send Message activity in a Joule skill 
+
+###Match
+@stored-in-ims
+[ ] Sends an email after a skill is completed
+[ ] Shows a message in a Joule conversation
+[VALIDATE_9]

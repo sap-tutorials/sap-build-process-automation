@@ -1,0 +1,12 @@
+[VALIDATE_7]
+###Rule
+single-choice
+
+###Question
+True or False - SAP Core AI is necessary for all Joule Studio skills and agents.
+
+###Match
+@stored-in-ims
+[ ] True
+[ ] False
+[VALIDATE_7]

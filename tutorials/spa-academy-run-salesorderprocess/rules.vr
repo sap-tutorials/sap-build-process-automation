@@ -1,0 +1,31 @@
+
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+Where can the definitionId of the Business Process be checked?
+
+###Match
+@stored-in-ims
+[ ] SAP Build Lobby
+[ ] Triggers Section of the Business Process
+[ ] Monitoring Section > Manage > Process and Workflow instances
+[ ] Inbox
+[VALIDATE_3]
+
+
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+Where can an end user view the forms?
+
+###Match
+@stored-in-ims
+[ ] Chat Bot
+[ ] Monitor Workflow Application
+[ ] My Inbox
+[ ] Process Workspace
+[VALIDATE_5]

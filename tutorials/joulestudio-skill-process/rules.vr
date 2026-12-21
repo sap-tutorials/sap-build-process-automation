@@ -1,0 +1,12 @@
+[VALIDATE_10]
+###Rule
+single-choice
+
+###Question
+To make your automated process usable in a Joule skill, you need to choose "Publish to Library". Where do you do this?
+
+###Match
+@stored-in-ims
+[ ] Joule Studio
+[ ] Lobby
+[VALIDATE_10]
