@@ -1,0 +1,18 @@
+
+
+
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+What roles are available for SAP Build Process Automation?
+
+###Match
+@stored-in-ims
+[ ] ProcessAutomationAdmin
+[ ] ProcessAutomationDeveloper
+[ ] ProcessAutomationUser
+[ ] ProcessAutomationTester
+[ ] ProcessAutomationParticipant
+[VALIDATE_1]

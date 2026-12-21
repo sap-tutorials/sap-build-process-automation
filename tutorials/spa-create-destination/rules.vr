@@ -1,0 +1,14 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+What is the destination parameter to be added to view the BTP destination in SAP Build Process Automation Tenant ?
+
+###Match
+@stored-in-ims
+[ ] WEDIDE enabled
+[ ] sap.processautomation.enabled
+[ ] sap-client
+[ ] Trust All
+[VALIDATE_1]

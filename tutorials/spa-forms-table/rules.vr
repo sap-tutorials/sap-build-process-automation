@@ -1,0 +1,13 @@
+[VALIDATE_4]
+###Rule
+multiple-choice
+
+###Question
+Which of the following are true concerning input and output parameters?
+
+###Match
+@stored-in-ims
+[ ] An input or output parameter is a variable that is passed, received, or sent from one automation, SDK activity or control to another.
+[ ] They allow you to exchange data in the workflow of your automation between activities, screens and scripts.
+[ ] They do not allow you to manipulate data that you can use in your workflow.
+[VALIDATE_4]

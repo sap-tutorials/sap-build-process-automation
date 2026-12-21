@@ -1,0 +1,15 @@
+
+[VALIDATE_4]
+###Rule
+multiple-choice
+
+###Question
+Where can you check if (a) action has been completed or not, and (b) the outcome of the Action execution?
+
+###Match
+@stored-in-ims
+[ ] Manage Workflow
+[ ] LOGS in Monitor Workflow Instance
+[ ] CONTEXT in Monitor Workflow Instance
+[ ] MyInbox
+[VALIDATE_4]

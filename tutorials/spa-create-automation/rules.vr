@@ -1,0 +1,28 @@
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Excel Cloud Link activity is used for:
+
+###Match
+@stored-in-ims
+[ ] Looping through data
+[ ] Excel data mapping
+[ ] Open an Excel file
+[VALIDATE_3]
+
+[VALIDATE_6]
+###Rule
+single-choice
+
+###Question
+To loop through data, which activity is used?
+
+###Match
+@stored-in-ims
+[ ] For Each activity
+[ ] Condition activity
+[ ] End Loop activity
+[VALIDATE_6]

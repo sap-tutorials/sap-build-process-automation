@@ -1,0 +1,28 @@
+
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+You used the data type "Invoice" in the decision, where was this data type coming from?
+
+###Match
+@stored-in-ims
+[ ] I just created the data type now.
+[ ] It was part of the Automation.
+[ ] It was always there.
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+What can you define with a decision table?
+
+###Match
+@stored-in-ims
+[ ] The If and Then for multiple parameters.
+[ ] The agenda of a meeting.
+[ ] My loan costs.
+[VALIDATE_2]

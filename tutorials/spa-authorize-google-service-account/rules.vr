@@ -1,0 +1,15 @@
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Which SDK do you need to authorize Google within SAP Build Process Automation ?
+
+###Match
+@stored-in-ims
+[ ] Google Authorization
+[ ] Google Workspace
+[ ] Google Cloud Storage
+[ ] Google Vision AI
+[VALIDATE_3]

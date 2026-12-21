@@ -1,0 +1,45 @@
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+From where can you create action project?
+
+###Match
+@stored-in-ims
+[ ] Store
+[ ] Lobby
+[ ] Monitoring
+[ ] Connectors
+[VALIDATE_2]
+
+[VALIDATE_4]
+###Rule
+multiple-choice
+
+###Question
+What are different testing options for action project?
+
+###Match
+@stored-in-ims
+[ ] Destination
+[ ] Manual
+[ ] API Management
+[ ] Any REST Client
+[VALIDATE_4]
+
+[VALIDATE_6]
+###Rule
+single-choice
+
+###Question
+What is the mandatory operation for action project to be consumed in business process?
+
+###Match
+@stored-in-ims
+[ ] Save
+[ ] Publish
+[ ] Release
+[ ] Export
+[VALIDATE_6]

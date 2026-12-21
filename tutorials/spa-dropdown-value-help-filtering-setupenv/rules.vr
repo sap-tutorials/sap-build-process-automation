@@ -1,0 +1,13 @@
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+What should be the value of sap.processautomation.enabled in the BTP Destination so that it can be discovered in SAP Build Process Automation?
+
+###Match
+@stored-in-ims
+[ ] True
+[ ] False
+[VALIDATE_2]

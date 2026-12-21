@@ -1,0 +1,17 @@
+
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+What activity is required to disconnect a Google Account?
+
+###Match
+@stored-in-ims
+[ ] Stop automation in error
+[ ] Loop End
+[ ] Disconnect (Google)
+[ ] End
+[VALIDATE_4]
+
+

@@ -1,0 +1,14 @@
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+Is it mandatory to launch the present automation in attended mode?
+
+###Match
+@stored-in-ims
+[ ] No, you can launch the automation in unattended mode if you wish.
+[ ] You don't need to select a trigger type.
+[ ] Yes, because the user has an action to do.
+[VALIDATE_2]

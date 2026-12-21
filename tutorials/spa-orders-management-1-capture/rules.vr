@@ -1,0 +1,31 @@
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Which artifact type do we select to capture a screen?
+
+###Match
+@stored-in-ims
+[ ] Automation
+[ ] Application
+[ ] Declaration
+[ ] User Task
+[VALIDATE_3]
+
+
+[VALIDATE_6]
+###Rule
+multiple-choice
+
+###Question
+Which of the following can be tested in the application tester?
+
+###Match
+@stored-in-ims
+[ ] Application
+[ ] Screens
+[ ] Elements
+[ ] None of the above
+[VALIDATE_6]

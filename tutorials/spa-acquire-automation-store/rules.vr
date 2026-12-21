@@ -1,0 +1,14 @@
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+What characterizes store bots in the learning catalog?
+
+###Match
+@stored-in-ims
+[ ] They offer packages containing the SDK activities to design your automations.
+[ ] They offer pre-built content that showcases SAP Build Process Automation designing capabilities.
+[ ] They offer pre-built content that can be reused in your own automation.
+[ ] They offer pre-built content that teaches you how to monitor and troubleshoot executions.
+[VALIDATE_1]

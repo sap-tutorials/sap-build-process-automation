@@ -1,0 +1,13 @@
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+In SAP Build Process Automation, trigger forms can be used to:
+
+###Match
+@stored-in-ims
+[ ] add a notification
+[ ] add a new form
+[ ] start the process
+[VALIDATE_2]

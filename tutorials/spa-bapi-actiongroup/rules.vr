@@ -1,0 +1,15 @@
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Which of these are types of connection in BAPI?
+
+###Match
+@stored-in-ims
+[ ] SSO
+[ ] Basic
+[ ] Custom
+[ ] All
+[VALIDATE_3]
+

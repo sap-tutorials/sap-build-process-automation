@@ -1,0 +1,15 @@
+[VALIDATE_4]
+###Rule
+multiple-choice
+
+###Question
+Which of the following additional parameters must be configured in your destinations?
+
+###Match
+@stored-in-ims
+[ ] sap.applicationdevelopment.actions.enabled
+[ ] AppgyverEnabled
+[ ] sap.build.usage
+[ ] sap.processautomation.enabled
+[ ] HTML5.DynamicDestination
+[VALIDATE_4]

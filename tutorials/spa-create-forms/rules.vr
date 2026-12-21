@@ -1,0 +1,48 @@
+
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+What are some of the available Layout and/or Input fields?
+
+###Match
+@stored-in-ims
+[ ] Headlines
+[ ] Number
+[ ] Date
+[ ] Video
+[ ] Dropdown
+[VALIDATE_1]
+
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+SAP Build Process Automation helps you to easily and quickly create forms using:
+
+###Match
+@stored-in-ims
+[ ] Process Builder
+[ ] Form Builder
+[ ] Action Builder
+[ ] Manage Decision
+[VALIDATE_2]
+
+
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+In SAP Build Process Automation, forms can be used:
+
+###Match
+@stored-in-ims
+[ ] to start the process
+[ ] to approve or reject a task
+[ ] to notify requestor
+[ ] to send emails
+[VALIDATE_3]

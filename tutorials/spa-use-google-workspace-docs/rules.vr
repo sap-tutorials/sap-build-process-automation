@@ -1,0 +1,14 @@
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+Which activity is used to retrieve an existing Google Docs document ?
+
+###Match
+@stored-in-ims
+[ ] Get File (Google Docs)
+[ ] Retrieve Document (Google Docs)
+[ ] Delete Document (Google Docs)
+[ ] Get Document (Google Docs)
+[VALIDATE_2]

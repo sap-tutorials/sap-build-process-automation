@@ -1,0 +1,14 @@
+[VALIDATE_3]
+
+###Rule
+multiple-choice
+
+###Question
+Which property must be defined to use a Destination in the Action Editor ?
+
+###Match
+@stored-in-ims
+[ ] sap.actioneditor.enabled
+[ ] sap.applicationdevelopment.actions.enabled
+[ ] sap.processautomation.enabled
+[VALIDATE_3]

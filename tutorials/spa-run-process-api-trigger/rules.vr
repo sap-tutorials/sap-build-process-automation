@@ -1,0 +1,17 @@
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Where can we check the triggered process?
+
+###Match
+@stored-in-ims
+[ ] Lobby
+[ ] Connectors
+[ ] Store
+[ ] Monitoring
+[ ] Overview tab
+[ ] Control Tower
+[VALIDATE_3]

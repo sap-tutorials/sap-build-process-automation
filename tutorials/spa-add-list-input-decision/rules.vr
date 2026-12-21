@@ -1,0 +1,43 @@
+[VALIDATE_7]
+###Rule
+single-choice
+
+###Question
+What is the main purpose of using intermediate variables in this scenario?
+
+###Match
+@stored-in-ims
+[ ] Avoid syntax errors
+[ ] Store rule results
+[ ] Improve program performance
+[VALIDATE_7]
+
+[VALIDATE_8]
+
+###Rule
+single-choice
+
+###Question
+What type of rules are being added in this scenario?
+
+###Match
+@stored-in-ims
+[ ] Decision rules
+[ ] Error handling rules
+[ ] Text rules
+[VALIDATE_8]
+
+[VALIDATE_9]
+
+###Rule
+single-choice
+
+###Question
+What is the main objective of the Main Rule?
+
+###Match
+@stored-in-ims
+[ ] Execute all reusable error-testing rules for each order
+[ ] Validate orders to detect errors
+[ ] Create a list of orders with errors
+[VALIDATE_9]

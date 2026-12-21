@@ -1,0 +1,66 @@
+
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+After importing a Form, which file will you be able to access?
+
+###Match
+@stored-in-ims
+[ ] manifest.json
+[ ] invoice.pdf
+[ ] mta.yaml
+[ ] package.json
+[VALIDATE_1]
+
+
+
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+After adding the Approval Form, which artifacts needs to be updated to get your project free of errors?
+
+###Match
+@stored-in-ims
+[ ] Order Confirmation Form
+[ ] Get Order Automation
+[ ] Order Rejection Notification
+[ ] Approver Decision
+[VALIDATE_2]
+
+
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+From which artifact do you retrieve the Form link after deployment?
+
+###Match
+@stored-in-ims
+[ ] Approval Form
+[ ] Order Rejection Notification
+[ ] Trigger form
+[ ] Order Confirmation Form
+[VALIDATE_3]
+
+
+
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+Where can you work on your approval and notification tasks ?
+
+###Match
+@stored-in-ims
+[ ] in your sub-account cockpit
+[ ] in your inbox
+[ ] in your decision panel
+[ ] in your visibility scenario
+[VALIDATE_4]

@@ -1,0 +1,16 @@
+
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+Which configurations are necessary for process condition?
+
+###Match
+@stored-in-ims
+[ ] Add a condition to the process
+[ ] Configure if and else conditions
+[ ] Define the process flow for different conditional paths
+[ ] Map the condition input with process content
+[ ] Add environment variables
+[VALIDATE_2]

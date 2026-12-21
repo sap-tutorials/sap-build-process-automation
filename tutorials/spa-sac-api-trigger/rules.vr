@@ -1,0 +1,15 @@
+
+[VALIDATE_5]
+###Rule
+multiple-choice
+
+###Question
+When running a process what actions need to be performed beforehand?
+
+###Match
+@stored-in-ims
+[ ] Deploy the Process
+[ ] Work on the Tasks
+[ ] Monitor the Process
+[ ] Run the Process
+[VALIDATE_5]

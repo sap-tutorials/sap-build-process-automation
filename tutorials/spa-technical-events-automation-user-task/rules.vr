@@ -1,0 +1,14 @@
+
+[VALIDATE_10]
+###Rule
+single-choice
+
+###Question
+What activity sets the values into an Excel spreadsheet?
+
+###Match
+@stored-in-ims
+[ ] Set Formulas (Cells)
+[ ] Set Values (Cells)
+[ ] Get Values (Cells)
+[VALIDATE_10]

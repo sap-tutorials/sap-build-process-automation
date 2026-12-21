@@ -1,0 +1,13 @@
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+Which screen capture mode of the Recorder lets you capture elements that disappear from a screen when you lose focus on the screen to be captured?
+
+###Match
+@stored-in-ims
+[ ] Automatic Capture Mode
+[ ] Manual Capture Mode
+[ ] Capture on Hover Mode
+[VALIDATE_5]

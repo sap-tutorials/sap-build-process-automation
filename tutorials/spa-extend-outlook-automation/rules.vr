@@ -1,0 +1,26 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+Which is not a valid activity in Outlook SDK?
+###Match
+@stored-in-ims
+[ ] Get Mail Recipients Name (Outlook)
+[ ] Get Mail Sender (Outlook)
+[ ] Get Mail Subject (Outlook)
+[VALIDATE_1]
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Which of the below activity can be used to save a specific attachment?
+
+###Match
+@stored-in-ims
+[ ] Save Mail Attachment (Outlook)
+[ ] Save Email Attachment (Outlook)
+[ ] Save This Attachment (Outlook)
+[VALIDATE_3]

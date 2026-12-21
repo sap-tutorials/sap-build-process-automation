@@ -1,0 +1,28 @@
+[VALIDATE_6]
+###Rule
+single-choice
+
+###Question
+Which of the following statement about multi-level collections is true based on the example of a table with two dimensions to retrieve the cell data?
+
+###Match
+@stored-in-ims
+[ ] In the automation workflow, dragging and dropping the Get Element activity on the table cell generates 4 For Each loops.
+[ ] In the automation workflow, the second For Each loops through the rows.
+[ ] In the automation workflow, the second For Each loops through each cell of the row and then gets the text inside each cell.
+[VALIDATE_6]
+
+
+[VALIDATE_11]
+###Rule
+single-choice
+
+###Question
+Which activity is used to write data into a specific cell?
+
+###Match
+@stored-in-ims
+[ ] Set Active Cell
+[ ] Set Values (Cells)
+[ ] Get Values (Cells)
+[VALIDATE_11]

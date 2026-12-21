@@ -1,0 +1,15 @@
+
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+Once the OAuth client is created, what should you do with the credential file in json format ?
+
+###Match
+@stored-in-ims
+[ ] Open it
+[ ] Nothing
+[ ] Download it
+[ ] Download it and save it on your local machine
+[VALIDATE_4]

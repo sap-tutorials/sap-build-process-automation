@@ -1,0 +1,13 @@
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+Once you have completed the installation process of the SAP Build Process Automation setup, what needs to be done in order to execute automations?
+
+###Match
+@stored-in-ims
+[ ] Nothing more, your agent is fully operational.
+[ ] You need to create an automation and connect your tenant to it.
+[ ] You need to register your agent and connect it to an SAP Build Process Automation tenant.
+[VALIDATE_4]

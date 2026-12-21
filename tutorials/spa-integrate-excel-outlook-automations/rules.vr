@@ -1,0 +1,12 @@
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Which activity you will use to add custom code?
+###Match
+@stored-in-ims
+[ ] Add Custom Script
+[ ] Write Custom Script
+[ ] Custom Script
+[VALIDATE_3]

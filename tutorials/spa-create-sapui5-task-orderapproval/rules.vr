@@ -1,0 +1,66 @@
+
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+What do you need to create and configure in SAP Business Application Studio in order to create a project?
+
+###Match
+@stored-in-ims
+[ ] Dev Space
+[ ] Lobby
+[ ] Store
+[ ] Inbox
+[VALIDATE_1]
+
+
+
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+Once you have created a project, which MTA modules do you need to add?
+
+###Match
+@stored-in-ims
+[ ] Approuter Configuration
+[ ] Business Process
+[ ] Workflow UI
+[ ] Decision
+[VALIDATE_2]
+
+
+
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+Which of the following files are customized ?
+
+###Match
+@stored-in-ims
+[ ] manifest.json
+[ ] myClass.java
+[ ] package.json
+[ ] App.view.xml
+[VALIDATE_3]
+
+
+
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+What do you need to deploy your application ?
+
+###Match
+@stored-in-ims
+[ ] login to the Cloud Foundry
+[ ] open your inbox
+[ ] add automation artifact
+[ ] create a subaccount in SAP Business Technology Platform
+[VALIDATE_4]

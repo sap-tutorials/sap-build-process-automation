@@ -1,0 +1,28 @@
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+What is a subprocess in the context of automation?
+
+###Match
+@stored-in-ims
+[ ] A process that runs in parallel to the main process
+[ ] A process that is executed after the main process
+[ ] A process that is executed before the main process
+[VALIDATE_4]
+
+[VALIDATE_5]
+
+###Rule
+single-choice
+
+###Question
+What are the benefits of using subprocesses?
+
+###Match
+@stored-in-ims
+[ ] Faster execution of processes
+[ ] Improved code modularity and reusability
+[ ] Reduced overall complexity of the main process
+[VALIDATE_5]

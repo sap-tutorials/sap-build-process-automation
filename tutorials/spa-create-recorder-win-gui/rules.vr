@@ -1,0 +1,13 @@
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+What are the different types available to create an application?
+
+###Match
+@stored-in-ims
+[ ] Manual Capture
+[ ] Recorder
+[ ] Track record
+[VALIDATE_3]

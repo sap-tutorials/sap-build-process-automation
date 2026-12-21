@@ -1,0 +1,38 @@
+
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+Which SDK do you need to authorize Google within SAP Build Process Automation ?
+
+###Match
+@stored-in-ims
+[ ] Google Authorization SDK
+[ ] Google Workspace SDK
+[ ] Google Cloud Storage SDK
+[ ] Google Vision AI SDK
+[VALIDATE_4]
+
+
+[VALIDATE_16]
+###Rule
+single-choice
+
+###Question
+Which Google Activities only work for Desktop Agent 3?
+
+###Match
+@stored-in-ims
+[ ] Select Google Authorization
+[ ] Send Email (Gmail)
+[ ] Authorize Google (OAuth Client ID)
+[ ] Disconnect (Google)
+[ ] Move File (Google Drive)
+[VALIDATE_16]
+
+
+
+
+
+

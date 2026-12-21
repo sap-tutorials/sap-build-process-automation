@@ -1,0 +1,15 @@
+[VALIDATE_4]
+###Rule
+multiple-choice
+
+###Question
+What are different components of Decisions:
+
+###Match
+@stored-in-ims
+[ ] Input data object
+[ ] Decision table
+[ ] Form
+[ ] Decision diagram
+[ ] Business Logic
+[VALIDATE_4]

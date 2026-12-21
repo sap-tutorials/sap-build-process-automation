@@ -1,0 +1,13 @@
+
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+Is destination mandatory to connect to backend system in SAP Build Process Automation?
+
+###Match
+@stored-in-ims
+[ ] Yes
+[ ] No
+[VALIDATE_1]
