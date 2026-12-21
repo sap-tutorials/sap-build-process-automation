@@ -1,0 +1,13 @@
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Which of the following Coontrols lets you loop through data ?
+
+###Match
+@stored-in-ims
+[ ] Condition
+[ ] For each
+[ ] Forever
+[VALIDATE_3]

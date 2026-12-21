@@ -1,0 +1,13 @@
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+SearchCriterionList is one of the parameter in SearchEmail Activity. Which of the below element is not a valid element to be used as part of searchCriterionList parameter?
+###Match
+@stored-in-ims
+[ ] body
+[ ] senderEmail
+[ ] hasAttachment
+[ ] isRead
+[VALIDATE_3]

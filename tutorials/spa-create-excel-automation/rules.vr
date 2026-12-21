@@ -1,0 +1,30 @@
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+What input information is required to use Excel Cloud Link activity?
+
+###Match
+@stored-in-ims
+[ ] Range Information
+[ ] Workbook Path
+[ ] Worksheet Name
+[ ] Worksheet
+[ ] Workbook
+[VALIDATE_2]
+
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+What input information is required to use Filter Range activity?
+
+###Match
+@stored-in-ims
+[ ] RangeDefinition
+[ ] FilteringColumn
+[ ] Criteria1
+[ ] operator
+[VALIDATE_3]

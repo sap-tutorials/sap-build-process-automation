@@ -1,0 +1,15 @@
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+How are the inputs added for an API trigger?
+
+###Match
+@stored-in-ims
+[ ] Overview page
+[ ] API trigger artifact
+[ ] Process inputs
+[ ] Data type artifact
+[VALIDATE_3]

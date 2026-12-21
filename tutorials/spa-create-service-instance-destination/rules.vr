@@ -1,0 +1,15 @@
+
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+How do you get the credentials to create a destination in SAP BTP Cockpit to trigger the API of business process in SAP Build Process Automation?
+
+###Match
+@stored-in-ims
+[ ] By creating instance of SAP Build Process Automation
+[ ] By creating instance and service key of SAP Build Process Automation
+[ ] Credentials are not required
+[ ] Credentials of any service in BTP can be added.
+[VALIDATE_3]

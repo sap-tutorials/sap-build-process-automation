@@ -1,0 +1,14 @@
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+What is not a type of custom variables?
+
+###Match
+@stored-in-ims
+[ ] Boolean
+[ ] Number
+[ ] Dropdown
+[ ] String
+[VALIDATE_3]

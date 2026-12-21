@@ -1,0 +1,12 @@
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+Once the Set activity is generated, you can change the value of the input if required.
+
+###Match
+@stored-in-ims
+[ ] True
+[ ] False
+[VALIDATE_4]
