@@ -1,0 +1,15 @@
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+From which application of SAP Build Process Automation, can you find the Sales Order ID created in the backend system?
+
+###Match
+@stored-in-ims
+[ ] Monitor Process and Workflow Instances
+[ ] MyInbox
+[ ] Manage Triggers
+[ ] Destination Settings
+[VALIDATE_3]

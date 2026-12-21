@@ -1,0 +1,14 @@
+[VALIDATE_12]
+###Rule
+single-choice
+
+###Question
+Which of the following is true about defining multi dimensional collections?
+
+###Match
+@stored-in-ims
+[ ] The table row and table cell need to be marked as a collection.
+[ ] You must capture an application table and declare only its rows.
+[ ] You need to declare each element of the table separately.
+[ ] The rows, the cells as well as all the elements within the table need to be declared.
+[VALIDATE_12]

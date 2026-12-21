@@ -1,0 +1,48 @@
+
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+Where will you create a business process project in SAP Build Process Automation?
+
+###Match
+@stored-in-ims
+[ ] Lobby
+[ ] Elevator
+[ ] Store
+[ ] Inbox
+[VALIDATE_1]
+
+
+
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+Once you have created a process, which artifacts are already there?
+
+###Match
+@stored-in-ims
+[ ] Start event
+[ ] Intermediate event
+[ ] End event
+[ ] Decision
+[VALIDATE_2]
+
+
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+Which of the following fields are available?
+
+###Match
+@stored-in-ims
+[ ] Text
+[ ] Signature
+[ ] Date
+[ ] PIN code
+[VALIDATE_3]

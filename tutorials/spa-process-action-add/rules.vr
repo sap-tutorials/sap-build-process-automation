@@ -1,0 +1,30 @@
+
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+Where can you discover action while adding to business process?
+
+###Match
+@stored-in-ims
+[ ] Artifacts
+[ ] Action Library
+[ ] Lobby
+[ ] Environment Variables
+[VALIDATE_5]
+
+[VALIDATE_6]
+###Rule
+multiple-choice
+
+###Question
+Why is action needed in business process?
+
+###Match
+@stored-in-ims
+[ ] to store data in external database
+[ ] to connect to SAP backend system
+[ ] to validate form fields
+[ ] to call third-party OData APIs
+[VALIDATE_6]

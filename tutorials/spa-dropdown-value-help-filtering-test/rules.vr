@@ -1,0 +1,14 @@
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+How many records get fetched and filtered in the dropdown?
+
+###Match
+@stored-in-ims
+[ ] All the records
+[ ] 100
+[ ] Number of records mentioned in $top
+[VALIDATE_2]

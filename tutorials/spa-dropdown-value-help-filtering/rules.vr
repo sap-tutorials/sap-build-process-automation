@@ -1,0 +1,29 @@
+
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+Where can you find the project template?
+
+###Match
+@stored-in-ims
+[ ] Store
+[ ] Settings
+[ ] Monitor
+[ ] Lobby
+[VALIDATE_1]
+
+
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+Will the action project be visible in Browse Library popup in the Form Editor if the Main Output Array is not specified in the results output parameter of Action Project?
+
+###Match
+@stored-in-ims
+[ ] No
+[ ] Yes
+[VALIDATE_4]

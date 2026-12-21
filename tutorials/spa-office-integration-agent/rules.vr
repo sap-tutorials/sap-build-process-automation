@@ -1,0 +1,31 @@
+
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+Which activity retrieves the details of a file which is on SharePoint or One Drive?
+
+###Match
+@stored-in-ims
+[ ] Get Recent Files
+[ ] Get Remote File Information
+[ ] Get Values
+[ ] Select 365online Authentication
+[ ] Get Data
+[VALIDATE_5]
+
+[VALIDATE_6]
+###Rule
+single-choice
+
+###Question
+Which activity retrieves the values, formulas or numberFormats from the current worksheet?
+
+###Match
+@stored-in-ims
+[ ] Log Message
+[ ] Get Values
+[ ] Send Email
+[ ] For Each
+[VALIDATE_6]
