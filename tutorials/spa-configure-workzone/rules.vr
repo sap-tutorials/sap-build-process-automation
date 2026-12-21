@@ -1,0 +1,27 @@
+
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+Should you give Launchpad Admin role to all users?
+
+###Match
+@stored-in-ims
+[ ] Yes, to allow them to modify whenever they need to.
+[ ] No, only the dashboard editor should have that role.
+[VALIDATE_5]
+
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+Do you need to create a SBPA service instance in your Free Tier subaccount?
+
+###Match
+@stored-in-ims
+[ ] yes
+[ ] no
+[VALIDATE_2]

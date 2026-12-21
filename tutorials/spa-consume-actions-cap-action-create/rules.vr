@@ -1,0 +1,13 @@
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+Why would you test the actions in the Action Editor?
+
+###Match
+@stored-in-ims
+[ ] To validate that the Open API specifications is correct.
+[ ] To validate that the input and output work as expected.
+[ ] To prepare the action for successful consumption in a business process.
+[VALIDATE_3]

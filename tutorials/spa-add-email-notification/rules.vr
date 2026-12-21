@@ -1,0 +1,16 @@
+
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+Which configurations are necessary for Mail?
+
+###Match
+@stored-in-ims
+[ ] Mail Activity Name
+[ ] To
+[ ] Subject
+[ ] CC and BCC
+[ ] Mail Body
+[VALIDATE_1]

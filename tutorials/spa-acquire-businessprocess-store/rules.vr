@@ -1,0 +1,16 @@
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+Which of the following are filters inside the SAP Build store?
+
+###Match
+@stored-in-ims
+[ ] Project Type
+[ ] Catalog
+[ ] Format Type
+[ ] Content Type
+[ ] Expertise
+[ ] Partner Type
+[VALIDATE_2]

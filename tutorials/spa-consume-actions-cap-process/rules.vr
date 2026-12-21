@@ -1,0 +1,15 @@
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+What filters can you use in Browse Library?
+
+###Match
+@stored-in-ims
+[ ] Line of Business
+[ ] Destinations
+[ ] Projects
+[ ] Action Type
+[ ] Products
+[VALIDATE_3]
